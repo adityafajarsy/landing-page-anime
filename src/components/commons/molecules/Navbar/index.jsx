@@ -39,9 +39,9 @@ const Navbar = () => {
           />
 
           <BoxProfile
-            name={"Aiden R. Vale"}
+            name={"Aditya Fajar SY"}
             onClick={() => console.log("profile")}
-            picture={"/images/dea-afrizal-about.png"}
+            picture={"/images/adityafajarsy2.png"}
           />
         </section>
       </header>

@@ -28,12 +28,12 @@ const HeroBanner = () => {
       <div className="absolute right-4 bottom-4 flex flex-col gap-4 max-md:bottom-14">
         <CardMedium
           title="About"
-          bgImg={"/images/dea-afrizal-about.png"}
+          bgImg={"/images/adityafajarsy2.png"}
           onClick={() => console.log('activated click')}
         />
         <CardMedium
           title="Skill"
-          bgImg={"/images/dea-afrizal-skills.png"}
+          bgImg={"/images/BRI01442.JPG"}
           onClick={() => console.log('activated click')}
         />
       </div>
